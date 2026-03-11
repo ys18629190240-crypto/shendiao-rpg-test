@@ -1,0 +1,6 @@
+[
+null,
+{"id":1,"battlerName":"yangguo","characterIndex":0,"characterName":"Actor1","classId":1,"equips":[2,0,0,3,0],"faceIndex":0,"faceName":"yangguo","traits":[],"initialLevel":1,"maxLevel":99,"name":"杨过","nickname":"西狂","note":"","profile":"杨康之子，性格叛逆但重情重义。独创黯然销魂掌绝技。","battlerHue":0},
+{"id":2,"battlerName":"xiaolongnv","characterIndex":1,"characterName":"Actor1","classId":2,"equips":[7,0,0,5,0],"faceIndex":1,"faceName":"xiaolongnv","traits":[],"initialLevel":1,"maxLevel":99,"name":"小龙女","nickname":"古墓主人","note":"","profile":"古墓派传人，玉女心经传人，清丽脱俗，武功高强。","battlerHue":0},
+{"id":3,"battlerName":"shendiao","characterIndex":2,"characterName":"Actor1","classId":3,"equips":[31,0,0,5,0],"faceIndex":2,"faceName":"shendiao","traits":[],"initialLevel":5,"maxLevel":99,"name":"神雕","nickname":"杨过伙伴","note":"","profile":"昔日伴侣所留神雕，体型巨大，通人性，能助战。","battlerHue":0}
+]

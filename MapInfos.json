@@ -1,0 +1,10 @@
+[
+null,
+{"id":1,"expanded":false,"name":"终南山脚","order":1,"parentId":0,"scrollX":0,"scrollY":0},
+{"id":2,"expanded":false,"name":"古墓入口","order":2,"parentId":0,"scrollX":0,"scrollY":0},
+{"id":3,"expanded":false,"name":"古墓内部","order":3,"parentId":0,"scrollX":0,"scrollY":0},
+{"id":4,"expanded":false,"name":"林间小道","order":4,"parentId":0,"scrollX":0,"scrollY":0},
+{"id":5,"expanded":false,"name":"绝情谷","order":5,"parentId":0,"scrollX":0,"scrollY":0},
+{"id":6,"expanded":false,"name":"襄阳城","order":6,"parentId":0,"scrollX":0,"scrollY":0},
+{"id":7,"expanded":false,"name":"断肠崖","order":7,"parentId":0,"scrollX":0,"scrollY":0}
+]

@@ -1,0 +1,57 @@
+[
+null,
+{
+  "id": 1,
+  "list": [
+    {"code": 101, "indent": 0, "parameters": ["", 0, 0, 2]},
+    {"code": 401, "indent": 0, "parameters": ["【序章】"]},
+    {"code": 401, "indent": 0, "parameters": [""]},
+    {"code": 401, "indent": 0, "parameters": ["杨过独自行走在终南山的山道上..."]},
+    {"code": 401, "indent": 0, "parameters": [""]},
+    {"code": 401, "indent": 0, "parameters": ["身后传来马蹄声，似乎有追兵将近..."]},
+    {"code": 205, "indent": 0, "parameters": [-1, {"list": [{"code": 4, "indent": null}], "repeat": false, "skippable": false, "wait": true}]},
+    {"code": 505, "indent": 0, "parameters": [{"code": 4, "indent": 0}]},
+    {"code": 101, "indent": 0, "parameters": ["", 0, 0, 2]},
+    {"code": 401, "indent": 0, "parameters": ["杨过：有人追来了！必须赶紧找个地方躲避..."]},
+    {"code": 121, "indent": 0, "parameters": [1, 1, 0]},
+    {"code": 0, "indent": 0, "parameters": []}
+  ],
+  "name": "游戏开始剧情",
+  "switchId": 1,
+  "trigger": 0
+},
+{
+  "id": 2,
+  "list": [
+    {"code": 101, "indent": 0, "parameters": ["", 0, 0, 2]},
+    {"code": 401, "indent": 0, "parameters": ["是否要存档？"]},
+    {"code": 102, "indent": 0, "parameters": [["存档", "取消"], 1]},
+    {"code": 402, "indent": 0, "parameters": [0, "存档"]},
+    {"code": 352, "indent": 0, "parameters": []},
+    {"code": 0, "indent": 0, "parameters": []},
+    {"code": 402, "indent": 0, "parameters": [1, "取消"]},
+    {"code": 0, "indent": 0, "parameters": []}
+  ],
+  "name": "存档点",
+  "switchId": 1,
+  "trigger": 0
+},
+{
+  "id": 3,
+  "list": [
+    {"code": 101, "indent": 0, "parameters": ["", 0, 0, 2]},
+    {"code": 401, "indent": 0, "parameters": ["这里可以恢复状态，要休息吗？"]},
+    {"code": 102, "indent": 0, "parameters": [["休息(免费)", "离开"], 1]},
+    {"code": 402, "indent": 0, "parameters": [0, "休息(免费)"]},
+    {"code": 314, "indent": 0, "parameters": [0, 0, -1]},
+    {"code": 101, "indent": 0, "parameters": ["", 0, 0, 2]},
+    {"code": 401, "indent": 0, "parameters": ["HP和MP已完全恢复！"]},
+    {"code": 0, "indent": 0, "parameters": []},
+    {"code": 402, "indent": 0, "parameters": [1, "离开"]},
+    {"code": 0, "indent": 0, "parameters": []}
+  ],
+  "name": "恢复点",
+  "switchId": 1,
+  "trigger": 0
+}
+]

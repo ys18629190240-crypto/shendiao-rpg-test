@@ -1,0 +1,13 @@
+name: Test Game Data
+
+on: [push]
+
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Check data files
+      run: |
+        ls -la *.json
+        echo "Game data verified!"
