@@ -1,0 +1,89 @@
+name: Game Test
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: windows-latest
+    
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+    
+    - name: Install Playwright
+      run: npm install playwright
+    
+    - name: Install browsers
+      run: npx playwright install chromium
+    
+    - name: Create test script
+      run: |
+        $script = @'
+        const { chromium } = require('playwright');
+        const path = require('path');
+        
+        (async () => {
+            const browser = await chromium.launch({ headless: true });
+            const page = await browser.newPage();
+            
+            // Load game from local file
+            const gamePath = path.resolve('./index.html');
+            await page.goto(`file://${gamePath}`);
+            
+            // Wait for game to load
+            await page.waitForTimeout(3000);
+            
+            // Check if Phaser loaded
+            const phaserLoaded = await page.evaluate(() => typeof Phaser !== 'undefined');
+            console.log('Phaser loaded:', phaserLoaded);
+            
+            // Check canvas exists
+            const hasCanvas = await page.evaluate(() => document.querySelector('canvas') !== null);
+            console.log('Canvas created:', hasCanvas);
+            
+            // Take screenshot
+            await page.screenshot({ path: 'game-screenshot.png', fullPage: true });
+            console.log('Screenshot saved');
+            
+            // Try clicking start button
+            try {
+                await page.click('text=开始游戏', { timeout: 5000 });
+                console.log('Start button clicked');
+                await page.waitForTimeout(2000);
+                await page.screenshot({ path: 'game-start.png', fullPage: true });
+            } catch(e) {
+                console.log('Start button not found:', e.message);
+            }
+            
+            // Check for errors
+            const errors = await page.evaluate(() => {
+                const errors = [];
+                window.onerror = (msg) => errors.push(msg);
+                return errors;
+            });
+            console.log('JS Errors:', errors.length);
+            
+            await browser.close();
+            
+            if (!phaserLoaded || !hasCanvas) {
+                process.exit(1);
+            }
+        })();
+        '@
+        $script | Out-File -FilePath test-game.ps1 -Encoding UTF8
+    
+    - name: Run test
+      run: node test-game.ps1
+    
+    - name: Upload screenshots
+      uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: game-screenshots
+        path: |
+          *.png
+        retention-days: 7

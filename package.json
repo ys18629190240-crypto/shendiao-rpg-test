@@ -1,0 +1,12 @@
+{
+  "name": "shendiao-rpg",
+  "version": "1.0.0",
+  "description": "神雕侠侣RPG",
+  "main": "index.html",
+  "window": {
+    "title": "神雕侠侣RPG",
+    "width": 816,
+    "height": 624,
+    "resizable": true
+  }
+}

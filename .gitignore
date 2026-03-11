@@ -1,0 +1,12 @@
+# 大文件
+*.dll
+*.exe
+*.log
+nw_*
+debug.log
+
+# 目录
+swiftshader/
+pnacl/
+locales/
+noVNC/

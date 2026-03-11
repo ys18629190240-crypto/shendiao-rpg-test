@@ -1,0 +1,13 @@
+[
+null,
+{"id":1,"animationId":6,"description":"初学者用的木剑，轻便但威力有限。","etypeId":1,"traits":[{"code":31,"dataId":1,"value":0},{"code":22,"dataId":0,"value":0}],"iconIndex":97,"name":"木剑","note":"","params":[0,0,5,0,0,0,0,0],"price":100,"wtypeId":2},
+{"id":2,"animationId":6,"description":"铁剑，比木剑锋利许多。","etypeId":1,"traits":[{"code":31,"dataId":1,"value":0},{"code":22,"dataId":0,"value":0}],"iconIndex":97,"name":"铁剑","note":"","params":[0,0,12,0,0,0,0,0],"price":400,"wtypeId":2},
+{"id":3,"animationId":6,"description":"精钢打造的宝剑，削铁如泥。","etypeId":1,"traits":[{"code":31,"dataId":1,"value":0},{"code":22,"dataId":0,"value":0}],"iconIndex":97,"name":"精钢剑","note":"","params":[0,0,20,0,0,0,0,0],"price":800,"wtypeId":2},
+{"id":4,"animationId":6,"description":"锋利无比的宝剑，江湖中人梦寐以求。","etypeId":1,"traits":[{"code":31,"dataId":1,"value":0},{"code":22,"dataId":0,"value":0}],"iconIndex":97,"name":"倚天剑","note":"","params":[0,0,35,0,0,0,0,0],"price":5000,"wtypeId":2},
+{"id":11,"animationId":6,"description":"由玄铁打造的重剑，无锋而利，极重。持此剑者可练成绝世剑法。","etypeId":1,"traits":[{"code":31,"dataId":1,"value":0},{"code":22,"dataId":0,"value":0}],"iconIndex":97,"name":"玄铁重剑","note":"","params":[0,0,45,5,0,0,0,0],"price":8000,"wtypeId":2},
+{"id":12,"animationId":6,"description":"杨过的专属神兵，由玄铁重剑打造而成，后赠予郭靖镇守襄阳。","etypeId":1,"traits":[{"code":31,"dataId":1,"value":0},{"code":22,"dataId":0,"value":0}],"iconIndex":97,"name":"倚天屠龙剑","note":"","params":[0,0,60,10,0,0,0,0],"price":12000,"wtypeId":2},
+{"id":21,"animationId":1,"description":"柔软的长索，可作武器。","etypeId":1,"traits":[{"code":31,"dataId":1,"value":0},{"code":22,"dataId":0,"value":0}],"iconIndex":101,"name":"白练","note":"","params":[0,0,8,0,0,0,0,0],"price":200,"wtypeId":6},
+{"id":22,"animationId":1,"description":"古墓派轻功必备，便于攀爬和战斗。","etypeId":1,"traits":[{"code":31,"dataId":1,"value":0},{"code":22,"dataId":0,"value":0}],"iconIndex":101,"name":"古墓长索","note":"","params":[0,0,15,0,5,5,5,0],"price":600,"wtypeId":6},
+{"id":31,"animationId":1,"description":"精致的绸带，可作防御和攻击之用。","etypeId":1,"traits":[{"code":31,"dataId":1,"value":0},{"code":22,"dataId":0,"value":0},{"code":54,"dataId":2,"value":1},{"code":34,"dataId":0,"value":1}],"iconIndex":106,"name":"绸带","note":"","params":[0,0,5,5,0,0,5,0],"price":300,"wtypeId":11},
+{"id":32,"animationId":1,"description":"小龙女专用，轻盈飘逸。","etypeId":1,"traits":[{"code":31,"dataId":1,"value":0},{"code":22,"dataId":0,"value":0},{"code":54,"dataId":2,"value":1},{"code":34,"dataId":0,"value":1}],"iconIndex":106,"name":"玉蜂绸带","note":"","params":[0,0,12,8,10,5,8,5],"price":1000,"wtypeId":11}
+]
